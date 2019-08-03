@@ -1,2 +1,2 @@
 # Analyse et prédiction des résultats de matchs de foot
-* [Poisson](Poisson)
+* [Loi-de-Poisson](Loi-de-Poisson)
